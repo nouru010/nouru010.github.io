@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nour Eddin, web developer</title>
+<meta name="description" content="Nour Eddin, web developer in training from Zliten, Libya. Projects, education and contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#fff;color:#111;font-family:Inter,system-ui,sans-serif;line-height:1.6}
+  a{color:#1D4ED8}a:hover{color:#1E3A8A}
+  .wrap{max-width:960px;margin:0 auto;padding:32px 24px 64px;display:flex;flex-direction:column;gap:64px}
+  header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding-bottom:20px;border-bottom:1px solid #E5E5E5}
+  header strong{font-size:16px}
+  nav a{padding:12px;font-size:15px;color:#444;text-decoration:none}
+  h1{margin:0;font-size:48px;line-height:1.1;letter-spacing:-0.02em}
+  h2{margin:0;font-size:24px;font-weight:600}
+  h3{margin:0;font-size:24px;font-weight:600}
+  p{margin:0}
+  .lead{font-size:19px;color:#444;max-width:680px}
+  .muted{color:#444}
+  .small{font-size:14px;color:#6B7280}
+  .intro{display:flex;flex-direction:column;gap:16px}
+  section{display:flex;flex-direction:column;gap:20px}
+  .project{display:flex;flex-wrap:wrap;gap:32px;padding-bottom:40px;border-bottom:1px solid #E5E5E5}
+  .shot{flex:1 1 360px;aspect-ratio:16/10;border-radius:8px;border:1px solid #E5E5E5;background:#F3F4F6;overflow:hidden}
+  .shot img{width:100%;height:100%;object-fit:cover;display:block}
+  .info{flex:1 1 360px;display:flex;flex-direction:column;gap:14px}
+  .status{font-size:14px;font-weight:600}
+  .live{color:#15803D}.planning{color:#B45309}
+  .btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;background:#111;color:#fff;font-weight:500;font-size:15px;text-decoration:none;align-self:flex-start}
+  .btn:hover{background:#333;color:#fff}
+  .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+  footer{display:flex;flex-direction:column;gap:10px;padding-top:24px;border-top:1px solid #E5E5E5}
+  @media (max-width:600px){h1{font-size:36px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <strong>Nour Eddin</strong>
+  <nav aria-label="Main">
+    <a href="#work">Work</a><a href="#education">Education</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="intro">
+  <h1>Nour Eddin</h1>
+  <p class="lead">I'm a web developer in training on the Tamkeen course by Tanmia 360 in Benghazi, and I'm from Zliten, Libya. These are the projects I've worked on, with links you can open.</p>
+  <p class="muted"><a href="mailto:nourualsalik@gmail.com">nourualsalik@gmail.com</a> · <a href="https://github.com/nouru010">GitHub</a> · <a href="https://x.com/laportew20son">X</a></p>
+</div>
+
+<section id="work" style="gap:40px">
+  <h2>Work</h2>
+
+  <article class="project">
+    <div class="shot"><img src="booking.png" alt="Screenshot of the 360 Space booking site" onerror="this.parentNode.style.display='none'"></div>
+    <div class="info">
+      <p class="status live">Live</p>
+      <h3>360 Space booking site</h3>
+      <p class="muted">A booking website for 360 Space (فضاء 360), built with a team using Claude Code. My part: the admin and reception side, where I handle bookings, attendance and payments.</p>
+      <p class="small">React · Next.js · Database</p>
+      <a class="btn" href="https://fadaa-360-prd.vercel.app/">Open the live site</a>
+    </div>
+  </article>
+
+  <article class="project">
+    <div class="shot"><img src="print-release.png" alt="Print release project" onerror="this.parentNode.style.display='none'"></div>
+    <div class="info">
+      <p class="status planning">In planning</p>
+      <h3>Print release</h3>
+      <p class="muted">A team project for 360 Space on the Tamkeen course. A member orders a print, then enters a password at the printer to release it. There are 4 of us. I write the BRD and PRD and give out the tasks.</p>
+    </div>
+  </article>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="row">
+    <div>
+      <p style="font-weight:600;font-size:17px">Tamkeen web developer course</p>
+      <p class="muted">Tanmia 360 (تنمية 360), Benghazi. Web developer training, with team projects for 360 Space.</p>
+    </div>
+    <p class="status planning">In progress, finishing early 2027</p>
+  </div>
+  <div class="row">
+    <div>
+      <p style="font-weight:600;font-size:17px">Secondary school</p>
+      <p class="muted">Zliten, Libya.</p>
+    </div>
+    <p class="small">Completed</p>
+  </div>
+</section>
+
+<section style="gap:10px">
+  <h2>Tools I use</h2>
+  <p class="muted">HTML, CSS, JavaScript, React, Next.js, Git and GitHub, Claude Code.</p>
+</section>
+
+<footer id="contact">
+  <h2>Contact</h2>
+  <p class="muted" style="line-height:1.8">Email: <a href="mailto:nourualsalik@gmail.com">nourualsalik@gmail.com</a><br>GitHub: <a href="https://github.com/nouru010">github.com/nouru010</a><br>X: <a href="https://x.com/laportew20son">@laportew20son</a></p>
+</footer>
+
+</div>
+</body>
+</html>
